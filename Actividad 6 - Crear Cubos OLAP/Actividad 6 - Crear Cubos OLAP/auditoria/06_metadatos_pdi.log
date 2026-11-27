@@ -1,0 +1,9 @@
+/tmp/MetaTest.java:6: warning: [deprecation] TransMeta(String) in TransMeta has been deprecated
+  for(String f:a){TransMeta t=new TransMeta(f); t.activateParameters();System.out.println(t.getName()+" steps="+t.getSteps().size()+" hops="+t.getTransHops().size());if(t.nrDatabases()>0){var d=t.getDatabase(0);d.initializeVariablesFrom(t);System.out.println("JDBC="+d.getURL()+"; driver="+d.getDriverClass());Class.forName(d.getDriverClass());}}
+                              ^
+1 warning
+Carga de ventas steps=2 hops=1
+JDBC=jdbc:postgresql://localhost:5432/actividad6_olap; driver=org.postgresql.Driver
+Agregaciones OLAP steps=2 hops=1
+JDBC=jdbc:postgresql://localhost:5432/actividad6_olap; driver=org.postgresql.Driver
+Validacion de ventas steps=3 hops=2

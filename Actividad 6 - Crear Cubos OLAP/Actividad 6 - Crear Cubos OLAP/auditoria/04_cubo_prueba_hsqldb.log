@@ -1,0 +1,15 @@
+#######################################################################
+WARNING:  no libwebkitgtk-1.0 detected, some features will be unavailable
+    Consider installing the package with apt-get or yum.
+    e.g. 'sudo apt-get install libwebkitgtk-1.0-0'
+#######################################################################
+Nov 27, 2026 3:42:25 AM sun.util.locale.provider.LocaleProviderAdapter <clinit>
+WARNING: COMPAT locale provider will be removed in a future release
+2026-11-27 03:42:27.587 - Pan - Logging is at level : Basic
+2026-11-27 03:42:27.594 - Pan - Start of run.
+2026-11-27 03:42:27.741 - Pan - Executing transformation locally
+2026-11-27 03:42:27.744 - Agregaciones OLAP - Dispatching started for transformation [Agregaciones OLAP]
+2026-11-27 03:42:27.767 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2026-11-27 03:42:28.321 - Leer cubo ROLAP PostgreSQL.0 - Finished reading query, closing connection
+2026-11-27 03:42:28.326 - Exportar cubo a CSV.0 - Finished processing (I=0, O=28, R=27, W=27, U=0, E=0)
+2026-11-27 03:42:28.450 - Leer cubo ROLAP PostgreSQL.0 - Finished processing (I=27, O=0, R=0, W=27, U=0, E=0)

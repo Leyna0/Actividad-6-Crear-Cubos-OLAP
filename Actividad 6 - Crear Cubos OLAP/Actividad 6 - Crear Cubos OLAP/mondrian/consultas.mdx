@@ -1,0 +1,16 @@
+-- Ejecutar cada consulta por separado en un cliente Mondrian/MDX.
+-- 1. Total general: 360000.
+SELECT {[Measures].[Ventas totales]} ON COLUMNS FROM [Ventas];
+
+-- A. Slice: Quito, 162000.
+SELECT {[Measures].[Ventas totales]} ON COLUMNS FROM [Ventas]
+WHERE ([Ubicacion].[Quito]);
+
+-- B. Dice: Q1 y Smartphones, 70000.
+SELECT {[Measures].[Ventas totales]} ON COLUMNS FROM [Ventas]
+WHERE ([Tiempo].[Q1], [Producto].[Smartphones]);
+
+-- D. Pivot: trimestres en columnas, ciudades en filas.
+SELECT {[Tiempo].[Trimestre].Members} ON COLUMNS,
+       {[Ubicacion].[Ciudad].Members} ON ROWS
+FROM [Ventas] WHERE ([Measures].[Ventas totales]);

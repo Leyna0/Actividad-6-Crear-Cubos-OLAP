@@ -1,0 +1,16 @@
+#######################################################################
+WARNING:  no libwebkitgtk-1.0 detected, some features will be unavailable
+    Consider installing the package with apt-get or yum.
+    e.g. 'sudo apt-get install libwebkitgtk-1.0-0'
+#######################################################################
+Nov 27, 2026 3:42:22 AM sun.util.locale.provider.LocaleProviderAdapter <clinit>
+WARNING: COMPAT locale provider will be removed in a future release
+2026-11-27 03:42:24.475 - Pan - Logging is at level : Basic
+2026-11-27 03:42:24.481 - Pan - Start of run.
+2026-11-27 03:42:24.557 - Pan - Executing transformation locally
+2026-11-27 03:42:24.559 - Validacion de ventas - Dispatching started for transformation [Validacion de ventas]
+2026-11-27 03:42:24.578 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2026-11-27 03:42:24.704 - Leer ventas de la guia.0 - Header row skipped in file 'file:///tmp/olap_project/Actividad%206%20-%20Crear%20Cubos%20OLAP/pentaho/../datos/ventas.csv'
+2026-11-27 03:42:24.707 - Leer ventas de la guia.0 - Finished processing (I=9, O=0, R=0, W=8, U=0, E=0)
+2026-11-27 03:42:24.710 - Control de total y filas.0 - Finished processing (I=0, O=0, R=8, W=1, U=0, E=0)
+2026-11-27 03:42:24.714 - Exportar control.0 - Finished processing (I=0, O=2, R=1, W=1, U=0, E=0)

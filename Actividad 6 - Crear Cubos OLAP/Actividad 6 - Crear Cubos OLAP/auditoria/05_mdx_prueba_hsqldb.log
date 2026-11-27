@@ -1,0 +1,35 @@
+/tmp/MdxTest.java:6: warning: [deprecation] execute(Query) in Connection has been deprecated
+  for(int i=0;i<qs.length;i++){var q=c.parseQuery(qs[i]);var r=c.execute(q);System.out.println("Consulta "+(i+1));r.print(new java.io.PrintWriter(System.out,true));r.close();}c.close();System.exit(0);
+                                                                ^
+1 warning
+Consulta 1
+Axis #0:
+{}
+Axis #1:
+{[Measures].[Ventas totales]}
+Row #0: 360,000.00
+Consulta 2
+Axis #0:
+{[Ubicacion].[Quito]}
+Axis #1:
+{[Measures].[Ventas totales]}
+Row #0: 162,000.00
+Consulta 3
+Axis #0:
+{[Tiempo].[Q1], [Producto].[Smartphones]}
+Axis #1:
+{[Measures].[Ventas totales]}
+Row #0: 70,000.00
+Consulta 4
+Axis #0:
+{[Measures].[Ventas totales]}
+Axis #1:
+{[Tiempo].[Q1]}
+{[Tiempo].[Q2]}
+Axis #2:
+{[Ubicacion].[Guayaquil]}
+{[Ubicacion].[Quito]}
+Row #0: 90,000.00
+Row #0: 108,000.00
+Row #1: 75,000.00
+Row #1: 87,000.00

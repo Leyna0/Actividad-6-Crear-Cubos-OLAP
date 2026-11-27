@@ -1,0 +1,9 @@
+# Credenciales y configuraciones locales (no guardar contraseñas en KTR)
+.env
+.env.*
+*.local
+*.secret
+# Archivos temporales
+*~
+*.bak
+.DS_Store

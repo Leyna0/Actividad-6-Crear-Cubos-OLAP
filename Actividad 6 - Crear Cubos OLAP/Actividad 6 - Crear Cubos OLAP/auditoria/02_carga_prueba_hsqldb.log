@@ -1,0 +1,15 @@
+#######################################################################
+WARNING:  no libwebkitgtk-1.0 detected, some features will be unavailable
+    Consider installing the package with apt-get or yum.
+    e.g. 'sudo apt-get install libwebkitgtk-1.0-0'
+#######################################################################
+Nov 27, 2026 3:41:21 AM sun.util.locale.provider.LocaleProviderAdapter <clinit>
+WARNING: COMPAT locale provider will be removed in a future release
+2026-11-27 03:41:24.412 - Pan - Logging is at level : Basic
+2026-11-27 03:41:24.419 - Pan - Start of run.
+2026-11-27 03:41:24.576 - Pan - Executing transformation locally
+2026-11-27 03:41:24.579 - Carga de ventas - Dispatching started for transformation [Carga de ventas]
+2026-11-27 03:41:24.600 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2026-11-27 03:41:24.730 - Leer ventas de la guia.0 - Header row skipped in file 'file:///tmp/test_olap/pentaho/../datos/ventas.csv'
+2026-11-27 03:41:24.732 - Leer ventas de la guia.0 - Finished processing (I=9, O=0, R=0, W=8, U=0, E=0)
+2026-11-27 03:41:25.380 - Cargar o actualizar PostgreSQL.0 - Finished processing (I=8, O=8, R=8, W=8, U=0, E=0)

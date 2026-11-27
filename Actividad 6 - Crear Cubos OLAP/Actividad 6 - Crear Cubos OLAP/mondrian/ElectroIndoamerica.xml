@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Schema name="ElectroIndoamerica" description="Cubo ROLAP de la matriz de ventas de la guía, con granularidad agregada">
+  <Cube name="Ventas" caption="Ventas de ElectroIndoamérica" cache="true" enabled="true">
+    <Table schema="public" name="ventas_simulacion_olap"/>
+    <Dimension name="Tiempo" caption="Tiempo">
+      <Hierarchy hasAll="true" allMemberName="Todos los trimestres">
+        <Level name="Trimestre" column="trimestre" type="String" uniqueMembers="true"/>
+      </Hierarchy>
+    </Dimension>
+    <Dimension name="Ubicacion" caption="Ubicación">
+      <Hierarchy hasAll="true" allMemberName="Todas las ciudades">
+        <Level name="Ciudad" column="ciudad" type="String" uniqueMembers="true"/>
+      </Hierarchy>
+    </Dimension>
+    <Dimension name="Producto" caption="Producto">
+      <Hierarchy hasAll="true" allMemberName="Todas las categorías">
+        <Level name="Categoria" caption="Categoría" column="categoria" type="String" uniqueMembers="true"/>
+      </Hierarchy>
+    </Dimension>
+    <Measure name="Ventas totales" column="ventas" aggregator="sum" formatString="#,##0.00"/>
+  </Cube>
+</Schema>
